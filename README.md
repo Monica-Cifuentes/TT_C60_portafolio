@@ -7,6 +7,8 @@ Aprendimos los conceptos básicos del lenguaje de programación de Python. Tales
 - Tuplas.
 - f-string.
 
+Entre otras.
+
 ## Sprint 2: Continuación de Python Básico
 En este proyecto realizamos ejercicios básicos de Python para aprender dichos contenidos.
 ## Sprint 3: ...
